@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Замиров Миррад</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero container">
+            <img src="profile.jpg" alt="Портрет" class="hero-img">
+            <div class="hero-text">
+                <h2>Веб-разработчик / Java-разработчик</h2>
+                <p>Изучаю азы веб-разработки и Java.</p>
+            </div>
+        </section>
+
+        <section id="about" class="container about">
+            <h2>Обо мне</h2>
+            <p>Мне 17 лет, люблю играть в баскетболл и компьютерные игры.
+                <br> Стек технологий: Java, JavaFX, HTML, CSS.
+                <br> Мой GitHub: <a href="https://github.com/Mir-back">https://github.com/Mir-back</a>
+                <br> Мой Telegram: <a href="https://t.me/mirrmixx">https://t.me/mirrmixx</a>
+            </p>
+        </section>
+
+        <section id="projects" class="container projects">
+            <h2>Проекты</h2>
+            <table>
+                <caption>Список проектов</caption>
+                <thead>
+                    <tr>
+                        <th>Название</th>
+                        <th>Технологии</th>
+                        <th>Описание</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A1 Construction</td>
+                        <td>HTML, CSS</td>
+                        <td>Обращение к строительной компании.</td>
+                    </tr>
+                    <tr>
+                        <td>Basket</td>
+                        <td>Java, JavaFX</td>
+                        <td>Двигать корзину влево-вправо и ловить мусор.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="gallery" class="container gallery">
+            <h2>Галерея</h2>
+            <ul class="gallery-grid">
+                <li><img src="project1.png" alt="Скриншот проекта 1"></li>
+                <li><img src="project2.png" alt="Скриншот проекта 2"></li>
+            </ul>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h2>Связаться</h2>
+            <form action="#" method="post" class="contact-form">
+                <div class="form-row">
+                    <label for="name">Имя</label>
+                    <input id="name" name="name" type="text">
+                </div>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email">
+                </div>
+                <div class="form-row">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                </div>
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 Замиров Миррад — Все права защищены</p>
+        </div>
+    </footer>
+</body>
+
+</html>
